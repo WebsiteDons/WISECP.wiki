@@ -31,8 +31,10 @@ Array
 ```
 
 ```php
-// get template vars in administration
+// get template vars in administration template files
 View::chose('admin');
+// get same values in own class
+View::$init->chose'admin');
 // get front end template vars
 View::chose('theme');
 ```
