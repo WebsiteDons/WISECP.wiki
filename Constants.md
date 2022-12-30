@@ -1,4 +1,8 @@
 List of core constants and the values
+Returned by PHP 
+```php
+print_r( get_defined_constants(true) );
+```
 
 ```txt
 CORE_DIR => /home/usr/public_html/billing/coremio/
