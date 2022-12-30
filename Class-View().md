@@ -36,5 +36,5 @@ View::chose('admin');
 // get same values in own class
 View::$init->chose'admin');
 // get front end template vars
-View::chose('theme');
+View::chose('website');
 ```
