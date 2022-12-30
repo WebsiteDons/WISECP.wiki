@@ -1,0 +1,16 @@
+**Methods**
+```txt
+init
+get
+merge
+set
+```
+```php
+Config::get('options');
+Config::get('general');
+Config::get('theme');
+Config::get('crypt');
+Config::get('cronjobs');
+Config::get('pictures');
+Config::get('database');
+```
