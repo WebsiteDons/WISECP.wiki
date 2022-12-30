@@ -1,4 +1,4 @@
-**Methods**
+**Methods** available statically
 ```txt
 init
 get
