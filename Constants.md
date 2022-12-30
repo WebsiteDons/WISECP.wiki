@@ -1,5 +1,4 @@
-List of core constants and the values
-Returned by PHP 
+List of core constants and the values returned by PHP 
 ```php
 print_r( get_defined_constants(true) );
 ```
