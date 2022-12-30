@@ -1,4 +1,4 @@
-# Return theme variables
+## Return theme variables
 
 **Methods** can be called statically
 ```txt
@@ -33,4 +33,6 @@ Array
 ```php
 // get template vars in administration
 View::chose('admin');
+// get front end template vars
+View::chose('theme');
 ```
