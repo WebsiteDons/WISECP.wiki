@@ -5,6 +5,8 @@ get
 merge
 set
 ```
+
+Using `get` for common array values.
 ```php
 Config::get('options');
 Config::get('general');
